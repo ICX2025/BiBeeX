@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 20px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+.animate-scale-in {
+  animation: scale-in 0.3s ease-out;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.4s ease-out;
+}
+
+@keyframes tj-pulse {
+  0% {
+    filter: drop-shadow(0 0 0px rgba(255, 79, 134, 0.15));
+    opacity: 0.96;
+  }
+  50% {
+    filter: drop-shadow(0 0 6px rgba(255, 79, 134, 0.45));
+    opacity: 1;
+  }
+  100% {
+    filter: drop-shadow(0 0 0px rgba(255, 79, 134, 0.15));
+    opacity: 0.96;
+  }
+}
+
+.tj-glow {
+  text-shadow: 0 0 8px rgba(255, 79, 134, 0.55), 0 0 18px rgba(255, 79, 134, 0.35);
+  animation: tj-pulse 2.2s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.neon-glow {
+  text-shadow: 0 0 10px rgba(255, 79, 134, 0.7), 0 0 20px rgba(255, 79, 134, 0.5), 0 0 30px rgba(255, 79, 134, 0.3);
+}
+
+.neon-glow-strong {
+  text-shadow: 0 0 15px rgba(255, 79, 134, 0.9), 0 0 30px rgba(255, 79, 134, 0.7), 0 0 45px rgba(255, 79, 134, 0.5);
+}
+
+.box-glow {
+  box-shadow: 0 0 20px rgba(255, 79, 134, 0.3), 0 0 40px rgba(217, 166, 58, 0.2);
+}
+
+.box-glow-hover {
+  box-shadow: 0 0 30px rgba(255, 79, 134, 0.5), 0 0 60px rgba(217, 166, 58, 0.3);
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}

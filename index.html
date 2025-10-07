@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="/android-chrome-192x192.png" />
+    <link rel="shortcut icon" href="/android-chrome-192x192.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#A1002C" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <title>BiBeeX.me | The Sensual Model Girl Experience</title>
+    <meta name="description" content="Discover BiBeeX — where a model girl's sensuality meets elegance and digital artistry. Explore an intimate world of charm, allure, and imagination through captivating visuals." />
+
+    <meta name="keywords" content="BiBeeX, model girl, sensual experience, GF model, female model, blonde, seductive visuals, digital elegance, artistic beauty, intimate charm, soft glamour, digital muse, immersive visuals, visual seduction, alluring photography, aesthetic emotion, creative intimacy, modern sensuality, captivating imagery, emotional allure, digital artistry, sensual storytelling" />
+
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://bibeex.me/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BiBeeX" />
+    <meta property="og:title" content="BiBeeX.me | The Sensual Model Girl Experience" />
+    <meta property="og:description" content="Discover BiBeeX — where a model girl's sensuality meets elegance and digital artistry. Explore an intimate world of charm, allure, and imagination." />
+    <meta property="og:url" content="https://bibeex.me" />
+    <meta property="og:image" content="https://bibeex.me/assets/hero-image.jpg" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@BiBeeX" />
+    <meta name="twitter:creator" content="@BiBeeX" />
+    <meta name="twitter:title" content="BiBeeX.me | The Sensual Model Girl Experience" />
+    <meta name="twitter:description" content="Discover BiBeeX — where a model girl's sensuality meets elegance and digital artistry." />
+    <meta name="twitter:image" content="https://bibeex.me/assets/hero-image.jpg" />
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA4_ID_BIBEE"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA4_ID_BIBEE');
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        const tier25Buttons = document.querySelectorAll('a[href*="amount=25"]');
+        const tier50Buttons = document.querySelectorAll('a[href*="amount=50"]');
+
+        tier25Buttons.forEach(btn => {
+          btn.addEventListener('click', function() {
+            gtag('event', 'pay_tip_25', {
+              event_category: 'Payments',
+              event_label: 'Support Tier $25',
+              value: 25
+            });
+          });
+        });
+
+        tier50Buttons.forEach(btn => {
+          btn.addEventListener('click', function() {
+            gtag('event', 'pay_tip_50', {
+              event_category: 'Payments',
+              event_label: 'Exclusive Tier $50',
+              value: 50
+            });
+          });
+        });
+      });
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "BiBeeX",
+      "url": "https://bibeex.me/",
+      "logo": "https://bibeex.me/logo.png",
+      "description": "Exclusive AI-generated content and premium sets"
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/68e3a8f7e9dc6219554aa5a1/1j6sko1nm';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+
+    // Set user attributes when chat loads
+    Tawk_API.onLoad = function(){
+      const email = localStorage.getItem('bibeexEmail');
+      const name = localStorage.getItem('bibeexName');
+
+      if(email){
+        Tawk_API.setAttributes({
+          'email': email,
+          'name': name || 'Guest'
+        }, function(error){});
+      }
+    };
+
+    // Track first message sent
+    Tawk_API.onChatMessageVisitor = function(message){
+      if(window.gtag && !sessionStorage.getItem('first_message_sent')){
+        sessionStorage.setItem('first_message_sent', 'true');
+        gtag('event', 'first_message_sent', {
+          event_category: 'engagement',
+          event_label: 'bibeex_chat_interaction'
+        });
+      }
+    };
+    </script>
+    <!--End of Tawk.to Script-->
+  </body>
+</html>
